@@ -1,107 +1,101 @@
-# Krasnoyarsk Tourism — Website
+# Сайт туристско-информационного центра Красноярского края
 
 <p align="center">
-  <strong>Tourist Information Center of Krasnoyarsk Krai</strong>
+  <strong>Информационный сайт для знакомства с туристическими возможностями Красноярского края</strong>
 </p>
 
 <p align="center">
-  A multi-page informational website designed to showcase the tourism potential of Krasnoyarsk Krai.
+  <img src="./Главная_1.jpg" alt="Главная страница сайта" width="100%">
 </p>
 
 <p align="center">
-  <img src="./Главная_1.jpg" alt="Website homepage" width="100%">
-</p>
-
-<p align="center">
-  <a href="https://youtu.be/7_xb-UWw7mw">▶ WATCH PROJECT DEMO</a>
+  <a href="https://youtu.be/7_xb-UWw7mw">▶ СМОТРЕТЬ ВИДЕОДЕМОНСТРАЦИЮ ПРОЕКТА</a>
 </p>
 
 ---
 
-## About the Project
+## О проекте
 
-This project is a multi-page informational website developed for the Tourist Information Center of Krasnoyarsk Krai.
+Многостраничный информационный сайт, разработанный для туристско-информационного центра Красноярского края.
 
-The main goal was to create an accessible and visually appealing digital platform for presenting tourism information and helping visitors explore the region.
+Цель проекта — создать удобную и визуально привлекательную платформу для представления туристической информации и знакомства пользователей с возможностями региона.
 
-## Key Features
+## Основные возможности
 
-- Multi-page website structure
-- Responsive layouts for different screen sizes
-- Interactive interface elements
-- Visual presentation of tourism information
-- Structured content and intuitive navigation
+- Многостраничная структура сайта.
+- Адаптивное отображение на различных устройствах.
+- Интерактивные элементы интерфейса.
+- Визуальное представление туристической информации.
+- Удобная навигация и структурированная подача контента.
 
-## Technologies
+## Используемые технологии
 
-| Technology | Purpose |
+| Технология | Назначение |
 |---|---|
-| HTML5 | Page structure |
-| CSS3 | Styling and responsive design |
-| JavaScript | Interactive elements |
+| HTML5 | Разметка и структура страниц |
+| CSS3 | Стилизация и адаптивная вёрстка |
+| JavaScript | Реализация интерактивных элементов |
 
-## Screenshots
+## Галерея проекта
 
-### Homepage
+### Главная страница
 
 <p align="center">
-  <img src="./Главная_1.jpg" alt="Homepage screenshot 1" width="100%">
+  <img src="./Главная_1.jpg" alt="Главная страница — экран 1" width="100%">
 </p>
 
 <p align="center">
-  <img src="./Главная_2.jpg" alt="Homepage screenshot 2" width="100%">
+  <img src="./Главная_2.jpg" alt="Главная страница — экран 2" width="100%">
 </p>
 
 <p align="center">
-  <img src="./Главная_3.jpg" alt="Homepage screenshot 3" width="100%">
+  <img src="./Главная_3.jpg" alt="Главная страница — экран 3" width="100%">
 </p>
 
 <p align="center">
-  <img src="./Главная_4.jpg" alt="Homepage screenshot 4" width="100%">
+  <img src="./Главная_4.jpg" alt="Главная страница — экран 4" width="100%">
 </p>
 
 <p align="center">
-  <img src="./Главная_5.jpg" alt="Homepage screenshot 5" width="100%">
+  <img src="./Главная_5.jpg" alt="Главная страница — экран 5" width="100%">
 </p>
 
-### Additional Website Screens
+### Дополнительные страницы и разделы
 
 <p align="center">
-  <img src="./Тест_1.jpg" alt="Additional website screenshot 1" width="100%">
+  <img src="./Тест_1.jpg" alt="Дополнительный раздел сайта 1" width="100%">
 </p>
 
 <p align="center">
-  <img src="./Тест_2.jpg" alt="Additional website screenshot 2" width="100%">
+  <img src="./Тест_2.jpg" alt="Дополнительный раздел сайта 2" width="100%">
 </p>
 
-## Video Demonstration
+## Видеодемонстрация
 
-Watch the video demonstration to explore the website interface, page layouts and functionality.
+В видеоролике представлена демонстрация интерфейса сайта, его страниц, навигации и реализованных функций.
 
-**[▶ Watch the full project demonstration on YouTube](PASTE_YOUTUBE_VIDEO_LINK_HERE)**
+**[▶ Посмотреть видеодемонстрацию проекта на YouTube]https://youtu.be/7_xb-UWw7mw**
 
-## My Contribution
+## Мой вклад в проект
 
-- Developed the website structure and page layouts.
-- Implemented responsive design using HTML and CSS.
-- Added interactive functionality using JavaScript.
-- Prepared and optimized visual assets.
-- Configured website deployment on Beget hosting.
-- Checked the website layout and functionality.
+- Разработка структуры сайта и макетов страниц.
+- Реализация адаптивной вёрстки с использованием HTML и CSS.
+- Добавление интерактивных элементов на JavaScript.
+- Подготовка и оптимизация графических материалов.
+- Настройка размещения сайта на хостинге Beget.
+- Проверка корректности отображения и работы сайта.
 
-## Project Information
+## Информация о проекте
 
-| Detail | Description |
+| Параметр | Значение |
 |---|---|
-| Project type | Educational / Practical Project |
-| Role | Web Developer |
-| Development period | July – August 2026 |
-| Status | Completed |
+| Тип проекта | Учебный / Практический |
+| Роль | Веб-разработчик |
+| Период разработки | Июль – август 2026 |
+| Статус | Завершён |
 
 ---
 
 <p align="center">
-  <strong>Designed and developed by Sofia Gorodilova</strong>
+  **Разработчик — София Городилова**
 </p>
-
-
